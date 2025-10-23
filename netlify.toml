@@ -9,3 +9,9 @@
   to = "https://jobsearch.api.jobtechdev.se/ad/:id"
   status = 200
   force = true
+
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
