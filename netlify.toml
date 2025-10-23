@@ -1,0 +1,11 @@
+[[redirects]]
+  from = "/jobtech/search"
+  to = "https://jobsearch.api.jobtechdev.se/search"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/jobtech/ad/:id"
+  to = "https://jobsearch.api.jobtechdev.se/ad/:id"
+  status = 200
+  force = true
